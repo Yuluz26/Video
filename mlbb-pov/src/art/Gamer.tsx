@@ -1,6 +1,8 @@
 import React from 'react';
 import { C } from '../theme';
 import { PhoneGrip } from './PhoneGrip';
+import { Head } from './Head';
+import type { Face } from './Head';
 
 // "Kita": the veteran player, front view, seated, holding his phone in landscape with both hands.
 // Drawn in a 600×760 box (hips at the bottom centre). Every pose and face is a prop, so scenes animate him
@@ -24,65 +26,32 @@ type Props = {
   idPrefix?: string;
 };
 
-type Face = { brows: [number, number, number, number]; open: number; mouth: string; bags?: boolean };
-
-// brows: [left outer dy, left inner dy, right inner dy, right outer dy]; + is down
+// brows: [left outer, left inner, right inner, right outer] (dy, + = down)
 const FACES: Record<Expr, Face> = {
-  focus: { brows: [0, 5, 5, 0], open: 0.92, mouth: 'M285,249 Q300,250 315,249' },
-  annoyed: { brows: [-3, 10, 10, -3], open: 0.8, mouth: 'M284,253 Q300,244 316,253' },
-  tired: { brows: [4, -3, -3, 4], open: 0.45, mouth: 'M286,251 Q300,249 314,251', bags: true },
-  bored: { brows: [2, 1, 1, 2], open: 0.5, mouth: 'M287,250 Q300,250 313,250', bags: true },
-  smirk: { brows: [1, 2, 0, -5], open: 0.62, mouth: 'M284,249 Q303,253 318,242' },
-  calm: { brows: [1, 0, 0, 1], open: 0.55, mouth: 'M284,246 Q300,255 316,246' },
-  knowing: { brows: [2, 3, -1, -7], open: 0.6, mouth: 'M285,249 Q304,252 318,243' },
-};
-
-const Eye: React.FC<{ cx: number; open: number; look: [number, number]; id: string; side: 1 | -1 }> = ({ cx, open, look, id, side }) => {
-  const cy = 182;
-  const ry = Math.max(0.8, 9.5 * open);
-  return (
-    <g>
-      <clipPath id={id}>
-        <ellipse cx={cx} cy={cy} rx={15} ry={ry} />
-      </clipPath>
-      <ellipse cx={cx} cy={cy} rx={15} ry={ry} fill="#f3ece6" />
-      <g clipPath={`url(#${id})`}>
-        <circle cx={cx + look[0] * 6} cy={cy + 1 + look[1] * 4} r={7.4} fill="#2a1710" />
-        <circle cx={cx + look[0] * 6} cy={cy + 1 + look[1] * 4} r={3.6} fill="#0b0605" />
-        <circle cx={cx + look[0] * 6 + 2.6} cy={cy - 2 + look[1] * 4} r={2.1} fill="#fff" opacity={0.9} />
-      </g>
-      {/* upper lid line, heavier at the outer corner */}
-      <path d={`M${cx - 16 * side},${cy + 1} Q${cx},${cy - ry - 3.5} ${cx + 16 * side},${cy - 1}`} fill="none" stroke={C.ink} strokeWidth={3.6} strokeLinecap="round" />
-    </g>
-  );
+  focus: { brows: [0, 4, 4, 0], open: 0.95, mouth: 'flat' },
+  annoyed: { brows: [-3, 9, 9, -3], open: 0.82, mouth: 'frown' },
+  tired: { brows: [4, -3, -3, 4], open: 0.5, mouth: 'flat', bags: true },
+  bored: { brows: [2, 1, 1, 2], open: 0.55, mouth: 'flat', bags: true },
+  smirk: { brows: [1, 2, 0, -5], open: 0.7, mouth: 'smirk' },
+  calm: { brows: [1, 0, 0, 1], open: 0.62, mouth: 'soft' },
+  knowing: { brows: [2, 3, -1, -7], open: 0.68, mouth: 'smirk' },
 };
 
 export const Gamer: React.FC<Props> = ({
   expr = 'focus', blink = 0, look = [0, 0], lean = 0, slump = 0, breathe = 0, tap = 0, headphones = 'neck',
   glow = C.cyan, glowAmount = 1, phoneDown = 0, mouthOpen = 0, idPrefix = 'g',
 }) => {
-  const f = FACES[expr];
-  const open = f.open * (1 - blink);
-  const [lo, li, ri, ro] = f.brows;
-  const by = 158;
   const phoneY = 455 + phoneDown * 120;
   const handY = phoneY + 47;
   const id = (s: string) => `${idPrefix}-${s}`;
   return (
     <g transform={`rotate(${lean} 300 760) translate(0 ${slump * 38})`}>
       <defs>
-        <radialGradient id={id('glow')} cx="50%" cy="80%" r="60%">
-          <stop offset="0%" stopColor={glow} stopOpacity={0.2 * glowAmount} />
-          <stop offset="100%" stopColor={glow} stopOpacity={0} />
-        </radialGradient>
         <linearGradient id={id('hood')} x1="0" y1="0" x2="1" y2="0">
           <stop offset="0%" stopColor={C.hoodieLight} />
           <stop offset="55%" stopColor={C.hoodie} />
           <stop offset="100%" stopColor={C.hoodieShade} />
         </linearGradient>
-        <clipPath id={id('face')}>
-          <path d="M232,150 C232,95 262,70 300,70 C338,70 368,95 368,150 L366,205 C362,250 335,281 300,283 C265,281 238,250 234,205 Z" />
-        </clipPath>
       </defs>
 
       {/* body breathes from the hips */}
@@ -113,38 +82,9 @@ export const Gamer: React.FC<Props> = ({
         </g>
       )}
 
-      {/* head */}
-      <g>
-        <ellipse cx={233} cy={186} rx={13} ry={22} fill={C.skinShade} stroke={C.ink} strokeWidth={4} />
-        <ellipse cx={367} cy={186} rx={13} ry={22} fill={C.skinShade} stroke={C.ink} strokeWidth={4} />
-        <path d="M232,150 C232,95 262,70 300,70 C338,70 368,95 368,150 L366,205 C362,250 335,281 300,283 C265,281 238,250 234,205 Z" fill={C.skin} stroke={C.ink} strokeWidth={5} />
-        <g clipPath={`url(#${id('face')})`}>
-          {/* cheek shadow on the far side, the phone's light from below, a magenta rim from the room */}
-          <path d="M334,90 C372,110 372,230 330,286 L380,286 L380,80 Z" fill={C.skinShade} opacity={0.55} />
-          <rect x={220} y={60} width={160} height={240} fill={`url(#${id('glow')})`} />
-          <path d="M365,120 C368,180 362,230 340,262" stroke={C.magenta} strokeWidth={5} fill="none" opacity={0.5} />
-        </g>
-        {/* hair: short on the sides, volume on top, a fringe that falls to the right */}
-        <path d="M226,168 C214,104 246,50 304,46 C356,44 390,86 380,156 C374,132 364,116 350,106 C336,120 306,126 276,116 C258,122 242,140 234,168 Z" fill={C.hair} stroke={C.ink} strokeWidth={4} strokeLinejoin="round" />
-        <path d="M276,116 C292,104 318,98 340,104 C330,90 300,84 270,96 Z" fill="#2a2433" opacity={0.8} />
-        <path d="M232,150 C230,130 234,118 240,110" stroke="#2c2735" strokeWidth={6} fill="none" opacity={0.6} />
-        {/* brows */}
-        <path d={`M254,${by + lo} Q270,${by - 6 + (lo + li) / 2} 288,${by + li}`} stroke={C.hair} strokeWidth={7.5} fill="none" strokeLinecap="round" />
-        <path d={`M312,${by + ri} Q330,${by - 6 + (ri + ro) / 2} 346,${by + ro}`} stroke={C.hair} strokeWidth={7.5} fill="none" strokeLinecap="round" />
-        {/* eyes */}
-        <Eye cx={271} open={open} look={look} id={id('el')} side={-1} />
-        <Eye cx={329} open={open} look={look} id={id('er')} side={1} />
-        {f.bags && (
-          <g opacity={0.5}>
-            <path d="M258,196 Q271,203 284,196" stroke={C.skinShade} strokeWidth={3} fill="none" />
-            <path d="M316,196 Q329,203 342,196" stroke={C.skinShade} strokeWidth={3} fill="none" />
-          </g>
-        )}
-        {/* nose */}
-        <path d="M301,192 C297,210 293,221 298,226 C302,229 307,228 310,224" stroke={C.skinShade} strokeWidth={4} fill="none" strokeLinecap="round" />
-        {/* mouth */}
-        <path d={f.mouth} stroke={C.ink} strokeWidth={4.5} fill="none" strokeLinecap="round" />
-        {mouthOpen > 0.01 && <ellipse cx={300} cy={252} rx={6 + 4 * mouthOpen} ry={1 + 6 * mouthOpen} fill="#3a1a17" stroke={C.ink} strokeWidth={3} />}
+      {/* head: the shared face, his hair, the phone's light from below and a magenta rim from the room */}
+      <g transform="translate(300 188)">
+        <Head face={FACES[expr]} skin={C.skin} shade={C.skinShade} hair="crop" hairColor={C.hair} blink={blink} look={look} rim={C.magenta} glow={glow} glowAmount={glowAmount} mouthOpen={mouthOpen} id={id('head')} />
       </g>
 
       {/* headphones on the ears (scene 5: the world goes quiet) */}

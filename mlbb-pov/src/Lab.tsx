@@ -16,7 +16,7 @@ export const Lab: React.FC = () => {
       <Room t={t} />
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
         <rect width={1080} height={1920} fill="rgba(0,0,0,0.5)" />
-        <g transform="translate(-480 -620) scale(2.6)">
+        <g transform="translate(-450 -150) scale(2.5)">
           <Gamer expr="focus" blink={blink(t)} tap={0.3} />
         </g>
         {(Object.keys(CAST) as (keyof typeof CAST)[]).map((k, i) => (
