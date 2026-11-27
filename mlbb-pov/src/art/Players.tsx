@@ -1,5 +1,6 @@
 import React from 'react';
 import { C } from '../theme';
+import { PhoneGrip } from './PhoneGrip';
 
 // Other players: head-and-shoulders, in a 400×460 box (shoulders at the bottom). One drawing, varied by
 // skin, hair, clothes and face, so the cast reads as different people in the same style as "kita".
@@ -111,13 +112,16 @@ export const Player: React.FC<{ look: Look; expr?: PExpr; blink?: number; id: st
           <path d="M248,104 L262,90 M256,112 L276,106 M240,96 L246,78" />
         </g>
       )}
-      {/* phone held low, lighting the chin */}
+      {/* forearms up from the bottom of the frame, phone in a landscape grip (same as "kita") */}
       {phone && (
         <g>
-          <rect x={150} y={360} width={100} height={150} rx={16} fill="#0d0e18" stroke={C.ink} strokeWidth={4} />
-          <rect x={150} y={356} width={100} height={6} rx={3} fill={C.cyan} opacity={0.6} />
-          <ellipse cx={170} cy={372} rx={20} ry={14} fill={look.skin} stroke={C.ink} strokeWidth={4} />
-          <ellipse cx={230} cy={372} rx={20} ry={14} fill={look.skin} stroke={C.ink} strokeWidth={4} />
+          {[`M70,470 C96,440 118,420 128,398`, `M330,470 C304,440 282,420 272,398`].map((d, i) => (
+            <g key={i}>
+              <path d={d} stroke={C.ink} strokeWidth={50} fill="none" strokeLinecap="round" />
+              <path d={d} stroke={look.shirt} strokeWidth={42} fill="none" strokeLinecap="round" />
+            </g>
+          ))}
+          <PhoneGrip cx={200} cy={392} w={168} skin={{ skin: look.skin, shade: look.shade, light: look.skin }} glow={C.cyan} tap={shake ? 0.6 : 0} />
         </g>
       )}
     </g>

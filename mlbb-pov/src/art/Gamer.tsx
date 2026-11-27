@@ -1,5 +1,6 @@
 import React from 'react';
 import { C } from '../theme';
+import { PhoneGrip } from './PhoneGrip';
 
 // "Kita": the veteran player, front view, seated, holding his phone in landscape with both hands.
 // Drawn in a 600×760 box (hips at the bottom centre). Every pose and face is a prop, so scenes animate him
@@ -66,7 +67,6 @@ export const Gamer: React.FC<Props> = ({
   const by = 158;
   const phoneY = 455 + phoneDown * 120;
   const handY = phoneY + 47;
-  const thumb = tap * 4;
   const id = (s: string) => `${idPrefix}-${s}`;
   return (
     <g transform={`rotate(${lean} 300 760) translate(0 ${slump * 38})`}>
@@ -173,25 +173,8 @@ export const Gamer: React.FC<Props> = ({
       <ellipse cx={206} cy={handY + 6} rx={26} ry={30} fill={C.hoodieShade} stroke={C.ink} strokeWidth={4} />
       <ellipse cx={394} cy={handY + 6} rx={26} ry={30} fill={C.hoodieShade} stroke={C.ink} strokeWidth={4} />
 
-      {/* phone (back to camera) */}
-      <g>
-        <rect x={198} y={phoneY - 6} width={204} height={106} rx={20} fill={glow} opacity={0.12 * glowAmount} />
-        <rect x={204} y={phoneY} width={192} height={94} rx={16} fill="#11121d" stroke={C.ink} strokeWidth={4} />
-        <rect x={212} y={phoneY + 6} width={176} height={82} rx={11} fill="none" stroke="#2a2e4a" strokeWidth={2} />
-        <rect x={352} y={phoneY + 12} width={26} height={44} rx={9} fill="#1b1d2c" stroke="#33374f" strokeWidth={2} />
-        <circle cx={365} cy={phoneY + 24} r={6} fill="#07070c" stroke="#3c4160" strokeWidth={2} />
-        <circle cx={365} cy={phoneY + 43} r={6} fill="#07070c" stroke="#3c4160" strokeWidth={2} />
-        {/* screen light escaping over the top edge */}
-        <path d={`M214,${phoneY + 1} L386,${phoneY + 1}`} stroke={glow} strokeWidth={2.5} opacity={0.8 * glowAmount} />
-      </g>
-
-      {/* hands around the phone's ends, thumbs over the top edge */}
-      <g>
-        <path d={`M186,${handY - 30} C202,${handY - 44} 230,${handY - 40} 236,${handY - 18} L238,${handY + 26} C232,${handY + 44} 200,${handY + 46} 186,${handY + 30} Z`} fill={C.skin} stroke={C.ink} strokeWidth={4} />
-        <path d={`M414,${handY - 30} C398,${handY - 44} 370,${handY - 40} 364,${handY - 18} L362,${handY + 26} C368,${handY + 44} 400,${handY + 46} 414,${handY + 30} Z`} fill={C.skin} stroke={C.ink} strokeWidth={4} />
-        <ellipse cx={244} cy={phoneY + 4 + thumb} rx={15} ry={10} fill={C.skinLight} stroke={C.ink} strokeWidth={3.5} transform={`rotate(-12 244 ${phoneY + 4})`} />
-        <ellipse cx={356} cy={phoneY + 4 + (tap > 0.5 ? 0 : thumb)} rx={15} ry={10} fill={C.skinLight} stroke={C.ink} strokeWidth={3.5} transform={`rotate(12 356 ${phoneY + 4})`} />
-      </g>
+      {/* phone in a landscape grip, hands round its ends (shared with the other players) */}
+      <PhoneGrip cx={300} cy={phoneY + 47} w={200} skin={{ skin: C.skin, shade: C.skinShade, light: C.skinLight }} glow={glow} glowAmount={glowAmount} tap={tap} />
     </g>
   );
 };
