@@ -83,13 +83,13 @@ export const Gamer: React.FC<Props> = ({
       )}
 
       {/* head: the shared face, his hair, the phone's light from below and a magenta rim from the room */}
-      <g transform="translate(300 188)">
+      <g transform="translate(300 212)">
         <Head face={FACES[expr]} skin={C.skin} shade={C.skinShade} hair="crop" hairColor={C.hair} blink={blink} look={look} rim={C.magenta} glow={glow} glowAmount={glowAmount} mouthOpen={mouthOpen} id={id('head')} />
       </g>
 
       {/* headphones on the ears (scene 5: the world goes quiet) */}
       {headphones === 'on' && (
-        <g>
+        <g transform="translate(0 24)">
           <path d="M224,180 C214,40 386,40 376,180" fill="none" stroke="#0d0e18" strokeWidth={15} strokeLinecap="round" />
           <path d="M232,96 C262,52 338,52 368,96" fill="none" stroke={C.cyan} strokeWidth={3} opacity={0.5} />
           <ellipse cx={226} cy={190} rx={26} ry={36} fill="#12141f" stroke={C.ink} strokeWidth={4} />

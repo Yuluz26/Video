@@ -33,15 +33,15 @@ export const Player: React.FC<{ look: Look; expr?: PExpr; blink?: number; id: st
     <g transform={`translate(${jitter} 0)`}>
       {/* a tudung drapes over the shoulders behind the face */}
       {look.hair === 'tudung' && (
-        <path d="M118,186 C104,96 156,54 200,54 C244,54 296,96 282,186 C296,262 316,318 336,350 C292,338 244,330 200,330 C156,330 108,338 64,350 C84,318 104,262 118,186 Z" fill={look.accent} stroke={C.ink} strokeWidth={5} strokeLinejoin="round" />
+        <path transform="translate(0 30)" d="M118,186 C104,96 156,54 200,54 C244,54 296,96 282,186 C296,262 316,318 336,350 C292,338 244,330 200,330 C156,330 108,338 64,350 C84,318 104,262 118,186 Z" fill={look.accent} stroke={C.ink} strokeWidth={5} strokeLinejoin="round" />
       )}
       {/* shoulders and collar */}
       <path d="M60,460 C66,360 120,322 200,318 C280,322 334,360 340,460 Z" fill={look.shirt} stroke={C.ink} strokeWidth={5} />
       <path d="M170,322 L200,352 L230,322" fill="none" stroke={look.hair === 'tudung' ? C.cyan : look.accent} strokeWidth={6} strokeLinejoin="round" />
       {look.hair === 'tudung' && <path d="M140,300 C170,324 230,324 260,300 L250,338 C220,352 180,352 150,338 Z" fill={look.accent} stroke={C.ink} strokeWidth={4} />}
       {/* neck */}
-      <path d="M180,250 L220,250 L224,322 C212,332 188,332 176,322 Z" fill={look.shade} stroke={C.ink} strokeWidth={4} />
-      <g transform="translate(200 176) scale(0.86)">
+      <path d="M180,276 L220,276 L224,322 C212,332 188,332 176,322 Z" fill={look.shade} stroke={C.ink} strokeWidth={4} />
+      <g transform="translate(200 206) scale(0.86)">
         <Head
           face={FACES[expr]} skin={look.skin} shade={look.shade} hair={look.hair} hairColor={look.hairColor} accent={look.accent}
           blink={blink} lashes={look.lashes} glasses={look.glasses} blush={look.lashes ? 1 : 0} glow={C.cyan} glowAmount={0.7} id={id}
@@ -49,10 +49,10 @@ export const Player: React.FC<{ look: Look; expr?: PExpr; blink?: number; id: st
         {expr === 'raging' && <path d="M-70,-36 C-72,-92 -40,-116 0,-116 C40,-116 72,-92 70,-36 L67,12 C62,52 36,82 0,90 C-36,82 -62,52 -67,12 Z" fill={C.lose} opacity={0.12} />}
       </g>
       {/* reaction marks */}
-      {(expr === 'sweat' || expr === 'frustrated') && <path d="M268,118 C264,130 260,138 266,144 C272,148 278,140 274,128 Z" fill="#9fe3ff" stroke={C.ink} strokeWidth={3} />}
+      {(expr === 'sweat' || expr === 'frustrated') && <path d="M268,148 C264,160 260,168 266,174 C272,178 278,170 274,158 Z" fill="#9fe3ff" stroke={C.ink} strokeWidth={3} />}
       {expr === 'raging' && (
         <g stroke={C.lose} strokeWidth={5} strokeLinecap="round">
-          <path d="M252,92 L266,78 M260,100 L280,94 M244,84 L250,66" />
+          <path d="M252,122 L266,108 M260,130 L280,124 M244,114 L250,96" />
         </g>
       )}
       {/* forearms up from the bottom of the frame, phone in a landscape grip (same as "kita") */}
