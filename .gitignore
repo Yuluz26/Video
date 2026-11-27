@@ -21,3 +21,9 @@ didik-promo/aura/hf/*/*.mp4
 didik-promo/aura/hf/*/gsap.min.js
 didik-promo/aura/hf/*/*.woff2
 didik-promo/public/aura/
+
+# MLBB POV: generated voice, music, SFX and renders (rebuild with npm run mlbb:tts / mlbb:audio / mlbb:render)
+mlbb-pov/public/voice/
+mlbb-pov/public/audio/
+mlbb-pov/output/
+mlbb-pov/.env

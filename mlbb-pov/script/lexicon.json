@@ -1,0 +1,30 @@
+{
+  "note": "Spoken spellings for words a Malay voice reads wrongly. Subtitles always use the script's own spelling. Matching is whole-word and case-insensitive; longer entries win.",
+  "espeak": {
+    "ML": "em el",
+    "matchmaking": "mèc meyking",
+    "match": "mèc",
+    "win rate": "win reyt",
+    "rank": "rengk",
+    "skill": "skil",
+    "player": "pleyer",
+    "account": "ekaun",
+    "hero": "hiro",
+    "Mythic": "mitik",
+    "serious": "siriyes",
+    "Immortal": "imortal",
+    "noob": "nub",
+    "tryhard": "trai had",
+    "enjoy": "enjoy"
+  },
+  "google": {
+    "ML": "em el",
+    "matchmaking": "mec-meiking",
+    "match": "mec",
+    "win rate": "win reit",
+    "rank": "rengk",
+    "Mythic": "mitik",
+    "tryhard": "trai had",
+    "account": "ekaun"
+  }
+}

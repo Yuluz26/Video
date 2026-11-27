@@ -1,0 +1,105 @@
+{
+  "title": "POV: Bila Player Veteran Dah Penat Dengan Matchmaking MLBB",
+  "note": "Every line of the voice-over, in order. *word* marks a keyword for the animated subtitles; the asterisks are never spoken. gap = silence after the line, in seconds.",
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "Dulu Kita Serius",
+      "lead": 0.6,
+      "tail": 0.5,
+      "lines": [
+        { "speaker": "narrator", "text": "Dulu kita main ML memang *beria*.", "gap": 0.45 },
+        { "speaker": "narrator", "text": "Kejar *rank*, jaga *win rate*, jaga jumlah *match*.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Kalau boleh, semua rekod permainan kita nak nampak *cantik*.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Matchmaking",
+      "lead": 0.5,
+      "tail": 0.6,
+      "lines": [
+        { "speaker": "narrator", "text": "Tapi makin lama kita main, makin kita nampak betapa *menyakitkan hati* sistem *matchmaking* ni.", "gap": 0.45 },
+        { "speaker": "narrator", "text": "Dah *bertahun-tahun* main, dah ada *skill*, tapi masih dipadankan dengan player yang kemahirannya *tak sepadan*.", "gap": 0.8 },
+        { "speaker": "narrator", "text": "Sampai satu tahap, kita dah *bosan*.", "gap": 0.3 }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Cara Baru Kita Santai",
+      "lead": 0.5,
+      "tail": 0.5,
+      "lines": [
+        { "speaker": "narrator", "text": "Jadi, kita cari *cara lain* untuk enjoy ML.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Buat *account baru*, guna *satu hero* yang sama, bantai dari *rank bawah* sampai *Mythic*.", "gap": 0.45 },
+        { "speaker": "narrator", "text": "Match *sikit*, win rate *tinggi*.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Sampai Mythic, buat *account baru lagi*.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Reaksi Player Lain",
+      "lead": 0.5,
+      "tail": 0.6,
+      "lines": [
+        { "speaker": "narrator", "text": "Ada yang *kagum* tengok win rate kita.", "gap": 0.35 },
+        { "speaker": "narrator", "text": "Ada yang *pelik* macam mana match sikit tapi dah sampai *Mythic*.", "gap": 0.5 },
+        { "speaker": "kawan", "text": "Weh, *rank bawah* pun nak main *serious* macam *Immortal* ke?", "gap": 0.6 },
+        { "speaker": "narrator", "text": "Sedangkan bagi kita, tengah *santai je*.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Kita Dah Tak Peduli",
+      "lead": 0.5,
+      "tail": 0.6,
+      "lines": [
+        { "speaker": "narrator", "text": "Nak cakap kita *beria*?", "gap": 0.3 },
+        { "speaker": "narrator", "text": "Nak cakap budak *rank bawah* bolehlah kita *bantai*?", "gap": 0.3 },
+        { "speaker": "narrator", "text": "Nak cakap kita *noob*?", "gap": 0.7 },
+        { "speaker": "narrator", "text": "*Pergi mampuslah*.", "gap": 0.5 },
+        { "speaker": "narrator", "text": "Kita dah *tak peduli* apa orang nak cakap.", "gap": 0.45 },
+        { "speaker": "narrator", "text": "Ini *cara kita* enjoy ML.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Kitaran Tanpa Penghujung",
+      "lead": 0.5,
+      "tail": 0.7,
+      "lines": [
+        { "speaker": "narrator", "text": "Buat *account baru*.", "gap": 0.3 },
+        { "speaker": "narrator", "text": "Guna *hero yang sama*.", "gap": 0.3 },
+        { "speaker": "narrator", "text": "Bantai sampai *Mythic*.", "gap": 0.3 },
+        { "speaker": "narrator", "text": "Buat account baru *lagi*.", "gap": 0.55 },
+        { "speaker": "narrator", "text": "Ulang benda yang sama sampai *puas*.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Bukan *sehari dua*, tapi dah *bertahun-tahun*.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Sebab Sebenar",
+      "lead": 0.5,
+      "tail": 0.8,
+      "lines": [
+        { "speaker": "narrator", "text": "Sebab kita nak diorang *rasa sendiri* apa yang kita pernah rasa dekat *rank atas*.", "gap": 0.45 },
+        { "speaker": "narrator", "text": "Betapa *seksanya* bermain dengan sistem matchmaking yang *tak seimbang*.", "gap": 0.55 },
+        { "speaker": "narrator", "text": "Dulu kita yang *terseksa* dengan matchmaking.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Sekarang, kita sendiri jadi *sebahagian* daripada *masalah* tu.", "gap": 0.8 },
+        { "speaker": "narrator", "text": "Dan kita *sedar* apa yang kita buat.", "gap": 0.2 }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Penutup",
+      "lead": 0.6,
+      "tail": 4.2,
+      "lines": [
+        { "speaker": "narrator", "text": "Kita dah *tak kisah* orang nak fikir apa.", "gap": 0.4 },
+        { "speaker": "narrator", "text": "Kita dah tak mengejar *pengiktirafan*.", "gap": 0.55 },
+        { "speaker": "narrator", "text": "Apa yang orang lain anggap *tryhard*, bagi kita cuma *santai*.", "gap": 0.8 },
+        { "speaker": "narrator", "text": "Dan mungkin, bukan kita *seorang je* player ML yang macam ni.", "gap": 0.2 }
+      ]
+    }
+  ]
+}

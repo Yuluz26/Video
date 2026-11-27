@@ -13,11 +13,13 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "noUnusedLocals": true
+    "noUnusedLocals": true,
+    "resolveJsonModule": true
   },
   "include": [
     "src",
     "didik-promo/remotion",
+    "mlbb-pov/src",
     "remotion.config.ts"
   ]
 }

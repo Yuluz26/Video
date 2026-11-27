@@ -1,0 +1,1962 @@
+{
+ "fps": 60,
+ "engine": "espeak",
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "Dulu Kita Serius",
+   "audio": "voice/s1.wav",
+   "seconds": 11.573,
+   "frames": 694,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Dulu kita main ML memang beria.",
+     "start": 0.6,
+     "end": 2.905,
+     "words": [
+      {
+       "w": "Dulu",
+       "key": false,
+       "start": 0.6,
+       "end": 0.98
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 0.98,
+       "end": 1.2
+      },
+      {
+       "w": "main",
+       "key": false,
+       "start": 1.2,
+       "end": 1.52
+      },
+      {
+       "w": "ML",
+       "key": false,
+       "start": 1.52,
+       "end": 1.98
+      },
+      {
+       "w": "memang",
+       "key": false,
+       "start": 1.98,
+       "end": 2.66
+      },
+      {
+       "w": "beria.",
+       "key": true,
+       "start": 2.66,
+       "end": 2.905
+      }
+     ],
+     "file": "voice/s1_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Kejar rank, jaga win rate, jaga jumlah match.",
+     "start": 3.355,
+     "end": 6.537,
+     "words": [
+      {
+       "w": "Kejar",
+       "key": false,
+       "start": 3.355,
+       "end": 3.928
+      },
+      {
+       "w": "rank,",
+       "key": true,
+       "start": 3.928,
+       "end": 4.215
+      },
+      {
+       "w": "jaga",
+       "key": false,
+       "start": 4.215,
+       "end": 4.375
+      },
+      {
+       "w": "win",
+       "key": true,
+       "start": 4.375,
+       "end": 4.455
+      },
+      {
+       "w": "rate,",
+       "key": true,
+       "start": 4.455,
+       "end": 5.375
+      },
+      {
+       "w": "jaga",
+       "key": false,
+       "start": 5.375,
+       "end": 5.615
+      },
+      {
+       "w": "jumlah",
+       "key": false,
+       "start": 5.615,
+       "end": 5.835
+      },
+      {
+       "w": "match.",
+       "key": true,
+       "start": 5.835,
+       "end": 6.355
+      }
+     ],
+     "file": "voice/s1_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Kalau boleh, semua rekod permainan kita nak nampak cantik.",
+     "start": 6.937,
+     "end": 10.873,
+     "words": [
+      {
+       "w": "Kalau",
+       "key": false,
+       "start": 6.937,
+       "end": 7.327
+      },
+      {
+       "w": "boleh,",
+       "key": false,
+       "start": 7.327,
+       "end": 7.837
+      },
+      {
+       "w": "semua",
+       "key": false,
+       "start": 7.837,
+       "end": 8.077
+      },
+      {
+       "w": "rekod",
+       "key": false,
+       "start": 8.077,
+       "end": 8.617
+      },
+      {
+       "w": "permainan",
+       "key": false,
+       "start": 8.617,
+       "end": 9.217
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 9.217,
+       "end": 9.404
+      },
+      {
+       "w": "nak",
+       "key": false,
+       "start": 9.404,
+       "end": 9.497
+      },
+      {
+       "w": "nampak",
+       "key": false,
+       "start": 9.497,
+       "end": 10.257
+      },
+      {
+       "w": "cantik.",
+       "key": true,
+       "start": 10.257,
+       "end": 10.757
+      }
+     ],
+     "file": "voice/s1_03.wav"
+    }
+   ],
+   "from": 0
+  },
+  {
+   "id": "s2",
+   "title": "Matchmaking",
+   "audio": "voice/s2.wav",
+   "seconds": 18.574,
+   "frames": 1114,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tapi makin lama kita main, makin kita nampak betapa menyakitkan hati sistem matchmaking ni.",
+     "start": 0.5,
+     "end": 6.874,
+     "words": [
+      {
+       "w": "Tapi",
+       "key": false,
+       "start": 0.5,
+       "end": 0.74
+      },
+      {
+       "w": "makin",
+       "key": false,
+       "start": 0.74,
+       "end": 1.22
+      },
+      {
+       "w": "lama",
+       "key": false,
+       "start": 1.22,
+       "end": 1.44
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 1.44,
+       "end": 1.76
+      },
+      {
+       "w": "main,",
+       "key": false,
+       "start": 1.76,
+       "end": 2.44
+      },
+      {
+       "w": "makin",
+       "key": false,
+       "start": 2.44,
+       "end": 2.84
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 2.84,
+       "end": 3.1
+      },
+      {
+       "w": "nampak",
+       "key": false,
+       "start": 3.1,
+       "end": 3.66
+      },
+      {
+       "w": "betapa",
+       "key": false,
+       "start": 3.66,
+       "end": 4.38
+      },
+      {
+       "w": "menyakitkan",
+       "key": true,
+       "start": 4.38,
+       "end": 4.84
+      },
+      {
+       "w": "hati",
+       "key": true,
+       "start": 4.84,
+       "end": 5.24
+      },
+      {
+       "w": "sistem",
+       "key": false,
+       "start": 5.24,
+       "end": 5.56
+      },
+      {
+       "w": "matchmaking",
+       "key": true,
+       "start": 5.56,
+       "end": 6.5
+      },
+      {
+       "w": "ni.",
+       "key": false,
+       "start": 6.5,
+       "end": 6.7
+      }
+     ],
+     "file": "voice/s2_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Dah bertahun-tahun main, dah ada skill, tapi masih dipadankan dengan player yang kemahirannya tak sepadan.",
+     "start": 7.324,
+     "end": 14.301,
+     "words": [
+      {
+       "w": "Dah",
+       "key": false,
+       "start": 7.324,
+       "end": 7.484
+      },
+      {
+       "w": "bertahun-tahun",
+       "key": true,
+       "start": 7.484,
+       "end": 8.404
+      },
+      {
+       "w": "main,",
+       "key": false,
+       "start": 8.404,
+       "end": 8.964
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 8.964,
+       "end": 9.124
+      },
+      {
+       "w": "ada",
+       "key": false,
+       "start": 9.124,
+       "end": 9.424
+      },
+      {
+       "w": "skill,",
+       "key": true,
+       "start": 9.424,
+       "end": 10.044
+      },
+      {
+       "w": "tapi",
+       "key": false,
+       "start": 10.044,
+       "end": 10.304
+      },
+      {
+       "w": "masih",
+       "key": false,
+       "start": 10.304,
+       "end": 10.884
+      },
+      {
+       "w": "dipadankan",
+       "key": false,
+       "start": 10.884,
+       "end": 11.424
+      },
+      {
+       "w": "dengan",
+       "key": false,
+       "start": 11.424,
+       "end": 11.824
+      },
+      {
+       "w": "player",
+       "key": false,
+       "start": 11.824,
+       "end": 12.084
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 12.084,
+       "end": 12.484
+      },
+      {
+       "w": "kemahirannya",
+       "key": false,
+       "start": 12.484,
+       "end": 13.204
+      },
+      {
+       "w": "tak",
+       "key": true,
+       "start": 13.204,
+       "end": 13.464
+      },
+      {
+       "w": "sepadan.",
+       "key": true,
+       "start": 13.464,
+       "end": 14.144
+      }
+     ],
+     "file": "voice/s2_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Sampai satu tahap, kita dah bosan.",
+     "start": 15.101,
+     "end": 17.674,
+     "words": [
+      {
+       "w": "Sampai",
+       "key": false,
+       "start": 15.101,
+       "end": 15.541
+      },
+      {
+       "w": "satu",
+       "key": false,
+       "start": 15.541,
+       "end": 15.801
+      },
+      {
+       "w": "tahap,",
+       "key": false,
+       "start": 15.801,
+       "end": 16.581
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 16.581,
+       "end": 16.801
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 16.801,
+       "end": 17.061
+      },
+      {
+       "w": "bosan.",
+       "key": true,
+       "start": 17.061,
+       "end": 17.501
+      }
+     ],
+     "file": "voice/s2_03.wav"
+    }
+   ],
+   "from": 694
+  },
+  {
+   "id": "s3",
+   "title": "Cara Baru Kita Santai",
+   "audio": "voice/s3.wav",
+   "seconds": 16.099,
+   "frames": 966,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Jadi, kita cari cara lain untuk enjoy ML.",
+     "start": 0.5,
+     "end": 3.955,
+     "words": [
+      {
+       "w": "Jadi,",
+       "key": false,
+       "start": 0.5,
+       "end": 1.06
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 1.06,
+       "end": 1.28
+      },
+      {
+       "w": "cari",
+       "key": false,
+       "start": 1.28,
+       "end": 1.8
+      },
+      {
+       "w": "cara",
+       "key": true,
+       "start": 1.8,
+       "end": 2.16
+      },
+      {
+       "w": "lain",
+       "key": true,
+       "start": 2.16,
+       "end": 2.42
+      },
+      {
+       "w": "untuk",
+       "key": false,
+       "start": 2.42,
+       "end": 2.84
+      },
+      {
+       "w": "enjoy",
+       "key": false,
+       "start": 2.84,
+       "end": 3.26
+      },
+      {
+       "w": "ML.",
+       "key": false,
+       "start": 3.26,
+       "end": 3.6
+      }
+     ],
+     "file": "voice/s3_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Buat account baru, guna satu hero yang sama, bantai dari rank bawah sampai Mythic.",
+     "start": 4.355,
+     "end": 9.8,
+     "words": [
+      {
+       "w": "Buat",
+       "key": false,
+       "start": 4.355,
+       "end": 4.675
+      },
+      {
+       "w": "account",
+       "key": true,
+       "start": 4.675,
+       "end": 5.055
+      },
+      {
+       "w": "baru,",
+       "key": true,
+       "start": 5.055,
+       "end": 5.655
+      },
+      {
+       "w": "guna",
+       "key": false,
+       "start": 5.655,
+       "end": 5.875
+      },
+      {
+       "w": "satu",
+       "key": true,
+       "start": 5.875,
+       "end": 6.155
+      },
+      {
+       "w": "hero",
+       "key": true,
+       "start": 6.155,
+       "end": 6.515
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 6.515,
+       "end": 6.815
+      },
+      {
+       "w": "sama,",
+       "key": false,
+       "start": 6.815,
+       "end": 7.435
+      },
+      {
+       "w": "bantai",
+       "key": false,
+       "start": 7.435,
+       "end": 7.835
+      },
+      {
+       "w": "dari",
+       "key": false,
+       "start": 7.835,
+       "end": 8.091
+      },
+      {
+       "w": "rank",
+       "key": true,
+       "start": 8.091,
+       "end": 8.219
+      },
+      {
+       "w": "bawah",
+       "key": true,
+       "start": 8.219,
+       "end": 8.475
+      },
+      {
+       "w": "sampai",
+       "key": false,
+       "start": 8.475,
+       "end": 9.635
+      },
+      {
+       "w": "Mythic.",
+       "key": true,
+       "start": 9.635,
+       "end": 9.801
+      }
+     ],
+     "file": "voice/s3_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Match sikit, win rate tinggi.",
+     "start": 10.25,
+     "end": 12.368,
+     "words": [
+      {
+       "w": "Match",
+       "key": false,
+       "start": 11.01,
+       "end": 11.15
+      },
+      {
+       "w": "sikit,",
+       "key": true,
+       "start": 11.15,
+       "end": 11.323
+      },
+      {
+       "w": "win",
+       "key": false,
+       "start": 11.323,
+       "end": 11.41
+      },
+      {
+       "w": "rate",
+       "key": false,
+       "start": 11.41,
+       "end": 11.67
+      },
+      {
+       "w": "tinggi.",
+       "key": true,
+       "start": 11.67,
+       "end": 12.23
+      }
+     ],
+     "file": "voice/s3_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Sampai Mythic, buat account baru lagi.",
+     "start": 12.768,
+     "end": 15.399,
+     "words": [
+      {
+       "w": "Sampai",
+       "key": false,
+       "start": 12.768,
+       "end": 13.208
+      },
+      {
+       "w": "Mythic,",
+       "key": false,
+       "start": 13.208,
+       "end": 13.788
+      },
+      {
+       "w": "buat",
+       "key": false,
+       "start": 13.788,
+       "end": 14.268
+      },
+      {
+       "w": "account",
+       "key": true,
+       "start": 14.268,
+       "end": 14.528
+      },
+      {
+       "w": "baru",
+       "key": true,
+       "start": 14.528,
+       "end": 14.888
+      },
+      {
+       "w": "lagi.",
+       "key": true,
+       "start": 14.888,
+       "end": 15.108
+      }
+     ],
+     "file": "voice/s3_04.wav"
+    }
+   ],
+   "from": 1808
+  },
+  {
+   "id": "s4",
+   "title": "Reaksi Player Lain",
+   "audio": "voice/s4.wav",
+   "seconds": 15.639,
+   "frames": 938,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ada yang kagum tengok win rate kita.",
+     "start": 0.5,
+     "end": 2.961,
+     "words": [
+      {
+       "w": "Ada",
+       "key": false,
+       "start": 0.5,
+       "end": 0.74
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 0.74,
+       "end": 0.96
+      },
+      {
+       "w": "kagum",
+       "key": true,
+       "start": 0.96,
+       "end": 1.42
+      },
+      {
+       "w": "tengok",
+       "key": false,
+       "start": 1.42,
+       "end": 1.78
+      },
+      {
+       "w": "win",
+       "key": false,
+       "start": 1.78,
+       "end": 1.96
+      },
+      {
+       "w": "rate",
+       "key": false,
+       "start": 1.96,
+       "end": 2.32
+      },
+      {
+       "w": "kita.",
+       "key": false,
+       "start": 2.32,
+       "end": 2.64
+      }
+     ],
+     "file": "voice/s4_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Ada yang pelik macam mana match sikit tapi dah sampai Mythic.",
+     "start": 3.311,
+     "end": 7.331,
+     "words": [
+      {
+       "w": "Ada",
+       "key": false,
+       "start": 3.311,
+       "end": 3.611
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 3.611,
+       "end": 3.811
+      },
+      {
+       "w": "pelik",
+       "key": true,
+       "start": 3.811,
+       "end": 4.191
+      },
+      {
+       "w": "macam",
+       "key": false,
+       "start": 4.191,
+       "end": 4.571
+      },
+      {
+       "w": "mana",
+       "key": false,
+       "start": 4.571,
+       "end": 4.911
+      },
+      {
+       "w": "match",
+       "key": false,
+       "start": 4.911,
+       "end": 5.311
+      },
+      {
+       "w": "sikit",
+       "key": false,
+       "start": 5.311,
+       "end": 5.871
+      },
+      {
+       "w": "tapi",
+       "key": false,
+       "start": 5.871,
+       "end": 6.191
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 6.191,
+       "end": 6.331
+      },
+      {
+       "w": "sampai",
+       "key": false,
+       "start": 6.331,
+       "end": 6.671
+      },
+      {
+       "w": "Mythic.",
+       "key": true,
+       "start": 6.671,
+       "end": 7.111
+      }
+     ],
+     "file": "voice/s4_02.wav"
+    },
+    {
+     "speaker": "kawan",
+     "text": "Weh, rank bawah pun nak main serious macam Immortal ke?",
+     "start": 7.831,
+     "end": 11.565,
+     "words": [
+      {
+       "w": "Weh,",
+       "key": false,
+       "start": 7.831,
+       "end": 8.08
+      },
+      {
+       "w": "rank",
+       "key": true,
+       "start": 8.08,
+       "end": 8.329
+      },
+      {
+       "w": "bawah",
+       "key": true,
+       "start": 8.329,
+       "end": 8.827
+      },
+      {
+       "w": "pun",
+       "key": false,
+       "start": 8.827,
+       "end": 9.076
+      },
+      {
+       "w": "nak",
+       "key": false,
+       "start": 9.076,
+       "end": 9.325
+      },
+      {
+       "w": "main",
+       "key": false,
+       "start": 9.325,
+       "end": 9.574
+      },
+      {
+       "w": "serious",
+       "key": true,
+       "start": 9.574,
+       "end": 10.072
+      },
+      {
+       "w": "macam",
+       "key": false,
+       "start": 10.072,
+       "end": 10.569
+      },
+      {
+       "w": "Immortal",
+       "key": true,
+       "start": 10.569,
+       "end": 11.316
+      },
+      {
+       "w": "ke?",
+       "key": false,
+       "start": 11.316,
+       "end": 11.565
+      }
+     ],
+     "file": "voice/s4_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Sedangkan bagi kita, tengah santai je.",
+     "start": 12.165,
+     "end": 14.839,
+     "words": [
+      {
+       "w": "Sedangkan",
+       "key": false,
+       "start": 12.165,
+       "end": 12.685
+      },
+      {
+       "w": "bagi",
+       "key": false,
+       "start": 12.685,
+       "end": 13.145
+      },
+      {
+       "w": "kita,",
+       "key": false,
+       "start": 13.145,
+       "end": 13.705
+      },
+      {
+       "w": "tengah",
+       "key": false,
+       "start": 13.705,
+       "end": 13.985
+      },
+      {
+       "w": "santai",
+       "key": true,
+       "start": 13.985,
+       "end": 14.465
+      },
+      {
+       "w": "je.",
+       "key": true,
+       "start": 14.465,
+       "end": 14.605
+      }
+     ],
+     "file": "voice/s4_04.wav"
+    }
+   ],
+   "from": 2774
+  },
+  {
+   "id": "s5",
+   "title": "Kita Dah Tak Peduli",
+   "audio": "voice/s5.wav",
+   "seconds": 15.778,
+   "frames": 947,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nak cakap kita beria?",
+     "start": 0.5,
+     "end": 2.071,
+     "words": [
+      {
+       "w": "Nak",
+       "key": false,
+       "start": 0.5,
+       "end": 0.7
+      },
+      {
+       "w": "cakap",
+       "key": false,
+       "start": 0.7,
+       "end": 1.1
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 1.1,
+       "end": 1.44
+      },
+      {
+       "w": "beria?",
+       "key": true,
+       "start": 1.44,
+       "end": 1.86
+      }
+     ],
+     "file": "voice/s5_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Nak cakap budak rank bawah bolehlah kita bantai?",
+     "start": 2.371,
+     "end": 5.568,
+     "words": [
+      {
+       "w": "Nak",
+       "key": false,
+       "start": 2.371,
+       "end": 2.511
+      },
+      {
+       "w": "cakap",
+       "key": false,
+       "start": 2.511,
+       "end": 2.791
+      },
+      {
+       "w": "budak",
+       "key": false,
+       "start": 2.791,
+       "end": 3.391
+      },
+      {
+       "w": "rank",
+       "key": true,
+       "start": 3.391,
+       "end": 3.891
+      },
+      {
+       "w": "bawah",
+       "key": true,
+       "start": 3.891,
+       "end": 4.031
+      },
+      {
+       "w": "bolehlah",
+       "key": false,
+       "start": 4.031,
+       "end": 4.571
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 4.571,
+       "end": 4.851
+      },
+      {
+       "w": "bantai?",
+       "key": true,
+       "start": 4.851,
+       "end": 5.431
+      }
+     ],
+     "file": "voice/s5_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Nak cakap kita noob?",
+     "start": 5.868,
+     "end": 7.372,
+     "words": [
+      {
+       "w": "Nak",
+       "key": false,
+       "start": 5.868,
+       "end": 6.048
+      },
+      {
+       "w": "cakap",
+       "key": false,
+       "start": 6.048,
+       "end": 6.468
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 6.468,
+       "end": 6.808
+      },
+      {
+       "w": "noob?",
+       "key": true,
+       "start": 6.808,
+       "end": 7.248
+      }
+     ],
+     "file": "voice/s5_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Pergi mampuslah.",
+     "start": 8.072,
+     "end": 9.266,
+     "words": [
+      {
+       "w": "Pergi",
+       "key": true,
+       "start": 8.072,
+       "end": 8.472
+      },
+      {
+       "w": "mampuslah.",
+       "key": true,
+       "start": 8.472,
+       "end": 9.266
+      }
+     ],
+     "file": "voice/s5_04.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Kita dah tak peduli apa orang nak cakap.",
+     "start": 9.766,
+     "end": 12.509,
+     "words": [
+      {
+       "w": "Kita",
+       "key": false,
+       "start": 9.766,
+       "end": 10.006
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 10.006,
+       "end": 10.326
+      },
+      {
+       "w": "tak",
+       "key": true,
+       "start": 10.326,
+       "end": 10.526
+      },
+      {
+       "w": "peduli",
+       "key": true,
+       "start": 10.526,
+       "end": 10.966
+      },
+      {
+       "w": "apa",
+       "key": false,
+       "start": 10.966,
+       "end": 11.166
+      },
+      {
+       "w": "orang",
+       "key": false,
+       "start": 11.166,
+       "end": 11.626
+      },
+      {
+       "w": "nak",
+       "key": false,
+       "start": 11.626,
+       "end": 11.826
+      },
+      {
+       "w": "cakap.",
+       "key": false,
+       "start": 11.826,
+       "end": 12.246
+      }
+     ],
+     "file": "voice/s5_05.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Ini cara kita enjoy ML.",
+     "start": 12.959,
+     "end": 14.978,
+     "words": [
+      {
+       "w": "Ini",
+       "key": false,
+       "start": 12.959,
+       "end": 13.179
+      },
+      {
+       "w": "cara",
+       "key": true,
+       "start": 13.179,
+       "end": 13.519
+      },
+      {
+       "w": "kita",
+       "key": true,
+       "start": 13.519,
+       "end": 13.839
+      },
+      {
+       "w": "enjoy",
+       "key": false,
+       "start": 13.839,
+       "end": 14.239
+      },
+      {
+       "w": "ML.",
+       "key": false,
+       "start": 14.239,
+       "end": 14.619
+      }
+     ],
+     "file": "voice/s5_06.wav"
+    }
+   ],
+   "from": 3712
+  },
+  {
+   "id": "s6",
+   "title": "Kitaran Tanpa Penghujung",
+   "audio": "voice/s6.wav",
+   "seconds": 14.097,
+   "frames": 846,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Buat account baru.",
+     "start": 0.5,
+     "end": 1.735,
+     "words": [
+      {
+       "w": "Buat",
+       "key": false,
+       "start": 0.5,
+       "end": 0.8
+      },
+      {
+       "w": "account",
+       "key": true,
+       "start": 0.8,
+       "end": 1.2
+      },
+      {
+       "w": "baru.",
+       "key": true,
+       "start": 1.2,
+       "end": 1.44
+      }
+     ],
+     "file": "voice/s6_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Guna hero yang sama.",
+     "start": 2.035,
+     "end": 3.408,
+     "words": [
+      {
+       "w": "Guna",
+       "key": false,
+       "start": 2.035,
+       "end": 2.255
+      },
+      {
+       "w": "hero",
+       "key": true,
+       "start": 2.255,
+       "end": 2.615
+      },
+      {
+       "w": "yang",
+       "key": true,
+       "start": 2.615,
+       "end": 2.855
+      },
+      {
+       "w": "sama.",
+       "key": true,
+       "start": 2.855,
+       "end": 3.175
+      }
+     ],
+     "file": "voice/s6_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Bantai sampai Mythic.",
+     "start": 3.708,
+     "end": 5.054,
+     "words": [
+      {
+       "w": "Bantai",
+       "key": false,
+       "start": 3.708,
+       "end": 4.128
+      },
+      {
+       "w": "sampai",
+       "key": false,
+       "start": 4.128,
+       "end": 4.548
+      },
+      {
+       "w": "Mythic.",
+       "key": true,
+       "start": 4.548,
+       "end": 5.054
+      }
+     ],
+     "file": "voice/s6_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Buat account baru lagi.",
+     "start": 5.354,
+     "end": 6.946,
+     "words": [
+      {
+       "w": "Buat",
+       "key": false,
+       "start": 5.354,
+       "end": 5.674
+      },
+      {
+       "w": "account",
+       "key": false,
+       "start": 5.674,
+       "end": 6.074
+      },
+      {
+       "w": "baru",
+       "key": false,
+       "start": 6.074,
+       "end": 6.454
+      },
+      {
+       "w": "lagi.",
+       "key": true,
+       "start": 6.454,
+       "end": 6.674
+      }
+     ],
+     "file": "voice/s6_04.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Ulang benda yang sama sampai puas.",
+     "start": 7.496,
+     "end": 9.792,
+     "words": [
+      {
+       "w": "Ulang",
+       "key": false,
+       "start": 7.496,
+       "end": 7.816
+      },
+      {
+       "w": "benda",
+       "key": false,
+       "start": 7.816,
+       "end": 8.196
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 8.196,
+       "end": 8.396
+      },
+      {
+       "w": "sama",
+       "key": false,
+       "start": 8.396,
+       "end": 8.736
+      },
+      {
+       "w": "sampai",
+       "key": false,
+       "start": 8.736,
+       "end": 9.636
+      },
+      {
+       "w": "puas.",
+       "key": true,
+       "start": 9.636,
+       "end": 9.792
+      }
+     ],
+     "file": "voice/s6_05.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Bukan sehari dua, tapi dah bertahun-tahun.",
+     "start": 10.192,
+     "end": 13.197,
+     "words": [
+      {
+       "w": "Bukan",
+       "key": false,
+       "start": 10.192,
+       "end": 10.512
+      },
+      {
+       "w": "sehari",
+       "key": true,
+       "start": 10.512,
+       "end": 11.012
+      },
+      {
+       "w": "dua,",
+       "key": true,
+       "start": 11.012,
+       "end": 11.572
+      },
+      {
+       "w": "tapi",
+       "key": false,
+       "start": 11.572,
+       "end": 11.792
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 11.792,
+       "end": 12.052
+      },
+      {
+       "w": "bertahun-tahun.",
+       "key": true,
+       "start": 12.052,
+       "end": 12.612
+      }
+     ],
+     "file": "voice/s6_06.wav"
+    }
+   ],
+   "from": 4659
+  },
+  {
+   "id": "s7",
+   "title": "Sebab Sebenar",
+   "audio": "voice/s7.wav",
+   "seconds": 22.696,
+   "frames": 1362,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sebab kita nak diorang rasa sendiri apa yang kita pernah rasa dekat rank atas.",
+     "start": 0.5,
+     "end": 5.815,
+     "words": [
+      {
+       "w": "Sebab",
+       "key": false,
+       "start": 0.5,
+       "end": 0.82
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 0.82,
+       "end": 1.16
+      },
+      {
+       "w": "nak",
+       "key": false,
+       "start": 1.16,
+       "end": 1.46
+      },
+      {
+       "w": "diorang",
+       "key": false,
+       "start": 1.46,
+       "end": 1.96
+      },
+      {
+       "w": "rasa",
+       "key": true,
+       "start": 1.96,
+       "end": 2.26
+      },
+      {
+       "w": "sendiri",
+       "key": true,
+       "start": 2.26,
+       "end": 2.68
+      },
+      {
+       "w": "apa",
+       "key": false,
+       "start": 2.68,
+       "end": 3.36
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 3.36,
+       "end": 3.44
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 3.44,
+       "end": 3.72
+      },
+      {
+       "w": "pernah",
+       "key": false,
+       "start": 3.72,
+       "end": 4.08
+      },
+      {
+       "w": "rasa",
+       "key": false,
+       "start": 4.08,
+       "end": 4.48
+      },
+      {
+       "w": "dekat",
+       "key": false,
+       "start": 4.48,
+       "end": 4.747
+      },
+      {
+       "w": "rank",
+       "key": true,
+       "start": 4.747,
+       "end": 4.88
+      },
+      {
+       "w": "atas.",
+       "key": true,
+       "start": 4.88,
+       "end": 5.48
+      }
+     ],
+     "file": "voice/s7_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Betapa seksanya bermain dengan sistem matchmaking yang tak seimbang.",
+     "start": 6.265,
+     "end": 10.554,
+     "words": [
+      {
+       "w": "Betapa",
+       "key": false,
+       "start": 6.265,
+       "end": 6.625
+      },
+      {
+       "w": "seksanya",
+       "key": true,
+       "start": 6.625,
+       "end": 7.225
+      },
+      {
+       "w": "bermain",
+       "key": false,
+       "start": 7.225,
+       "end": 7.685
+      },
+      {
+       "w": "dengan",
+       "key": false,
+       "start": 7.685,
+       "end": 7.805
+      },
+      {
+       "w": "sistem",
+       "key": false,
+       "start": 7.805,
+       "end": 8.285
+      },
+      {
+       "w": "matchmaking",
+       "key": false,
+       "start": 8.285,
+       "end": 9.065
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 9.065,
+       "end": 9.445
+      },
+      {
+       "w": "tak",
+       "key": true,
+       "start": 9.445,
+       "end": 9.725
+      },
+      {
+       "w": "seimbang.",
+       "key": true,
+       "start": 9.725,
+       "end": 10.345
+      }
+     ],
+     "file": "voice/s7_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Dulu kita yang terseksa dengan matchmaking.",
+     "start": 11.104,
+     "end": 13.991,
+     "words": [
+      {
+       "w": "Dulu",
+       "key": false,
+       "start": 11.104,
+       "end": 11.324
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 11.324,
+       "end": 11.644
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 11.644,
+       "end": 12.004
+      },
+      {
+       "w": "terseksa",
+       "key": true,
+       "start": 12.004,
+       "end": 12.724
+      },
+      {
+       "w": "dengan",
+       "key": false,
+       "start": 12.724,
+       "end": 12.884
+      },
+      {
+       "w": "matchmaking.",
+       "key": false,
+       "start": 12.884,
+       "end": 13.584
+      }
+     ],
+     "file": "voice/s7_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Sekarang, kita sendiri jadi sebahagian daripada masalah tu.",
+     "start": 14.391,
+     "end": 18.603,
+     "words": [
+      {
+       "w": "Sekarang,",
+       "key": false,
+       "start": 14.391,
+       "end": 15.251
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 15.251,
+       "end": 15.451
+      },
+      {
+       "w": "sendiri",
+       "key": false,
+       "start": 15.451,
+       "end": 15.871
+      },
+      {
+       "w": "jadi",
+       "key": false,
+       "start": 15.871,
+       "end": 16.251
+      },
+      {
+       "w": "sebahagian",
+       "key": true,
+       "start": 16.251,
+       "end": 17.011
+      },
+      {
+       "w": "daripada",
+       "key": false,
+       "start": 17.011,
+       "end": 17.611
+      },
+      {
+       "w": "masalah",
+       "key": true,
+       "start": 17.611,
+       "end": 18.131
+      },
+      {
+       "w": "tu.",
+       "key": false,
+       "start": 18.131,
+       "end": 18.391
+      }
+     ],
+     "file": "voice/s7_04.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Dan kita sedar apa yang kita buat.",
+     "start": 19.403,
+     "end": 21.696,
+     "words": [
+      {
+       "w": "Dan",
+       "key": false,
+       "start": 19.403,
+       "end": 19.563
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 19.563,
+       "end": 19.823
+      },
+      {
+       "w": "sedar",
+       "key": true,
+       "start": 19.823,
+       "end": 20.323
+      },
+      {
+       "w": "apa",
+       "key": false,
+       "start": 20.323,
+       "end": 20.583
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 20.583,
+       "end": 20.803
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 20.803,
+       "end": 21.143
+      },
+      {
+       "w": "buat.",
+       "key": false,
+       "start": 21.143,
+       "end": 21.403
+      }
+     ],
+     "file": "voice/s7_05.wav"
+    }
+   ],
+   "from": 5505
+  },
+  {
+   "id": "s8",
+   "title": "Penutup",
+   "audio": "voice/s8.wav",
+   "seconds": 20.237,
+   "frames": 1214,
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Kita dah tak kisah orang nak fikir apa.",
+     "start": 0.6,
+     "end": 3.316,
+     "words": [
+      {
+       "w": "Kita",
+       "key": false,
+       "start": 0.6,
+       "end": 0.84
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 0.84,
+       "end": 1.16
+      },
+      {
+       "w": "tak",
+       "key": true,
+       "start": 1.16,
+       "end": 1.36
+      },
+      {
+       "w": "kisah",
+       "key": true,
+       "start": 1.36,
+       "end": 1.82
+      },
+      {
+       "w": "orang",
+       "key": false,
+       "start": 1.82,
+       "end": 2.06
+      },
+      {
+       "w": "nak",
+       "key": false,
+       "start": 2.06,
+       "end": 2.42
+      },
+      {
+       "w": "fikir",
+       "key": false,
+       "start": 2.42,
+       "end": 2.88
+      },
+      {
+       "w": "apa.",
+       "key": false,
+       "start": 2.88,
+       "end": 3.08
+      }
+     ],
+     "file": "voice/s8_01.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Kita dah tak mengejar pengiktirafan.",
+     "start": 3.716,
+     "end": 6.055,
+     "words": [
+      {
+       "w": "Kita",
+       "key": false,
+       "start": 3.716,
+       "end": 3.956
+      },
+      {
+       "w": "dah",
+       "key": false,
+       "start": 3.956,
+       "end": 4.256
+      },
+      {
+       "w": "tak",
+       "key": false,
+       "start": 4.256,
+       "end": 4.436
+      },
+      {
+       "w": "mengejar",
+       "key": false,
+       "start": 4.436,
+       "end": 4.956
+      },
+      {
+       "w": "pengiktirafan.",
+       "key": true,
+       "start": 4.956,
+       "end": 5.736
+      }
+     ],
+     "file": "voice/s8_02.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Apa yang orang lain anggap tryhard, bagi kita cuma santai.",
+     "start": 6.605,
+     "end": 10.704,
+     "words": [
+      {
+       "w": "Apa",
+       "key": false,
+       "start": 6.605,
+       "end": 6.825
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 6.825,
+       "end": 7.085
+      },
+      {
+       "w": "orang",
+       "key": false,
+       "start": 7.085,
+       "end": 7.305
+      },
+      {
+       "w": "lain",
+       "key": false,
+       "start": 7.305,
+       "end": 7.725
+      },
+      {
+       "w": "anggap",
+       "key": false,
+       "start": 7.725,
+       "end": 8.185
+      },
+      {
+       "w": "tryhard,",
+       "key": true,
+       "start": 8.185,
+       "end": 9.045
+      },
+      {
+       "w": "bagi",
+       "key": false,
+       "start": 9.045,
+       "end": 9.425
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 9.425,
+       "end": 9.645
+      },
+      {
+       "w": "cuma",
+       "key": false,
+       "start": 9.645,
+       "end": 10.105
+      },
+      {
+       "w": "santai.",
+       "key": true,
+       "start": 10.105,
+       "end": 10.565
+      }
+     ],
+     "file": "voice/s8_03.wav"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Dan mungkin, bukan kita seorang je player ML yang macam ni.",
+     "start": 11.504,
+     "end": 15.837,
+     "words": [
+      {
+       "w": "Dan",
+       "key": false,
+       "start": 11.504,
+       "end": 11.664
+      },
+      {
+       "w": "mungkin,",
+       "key": false,
+       "start": 11.664,
+       "end": 12.384
+      },
+      {
+       "w": "bukan",
+       "key": false,
+       "start": 12.384,
+       "end": 12.804
+      },
+      {
+       "w": "kita",
+       "key": false,
+       "start": 12.804,
+       "end": 13.024
+      },
+      {
+       "w": "seorang",
+       "key": true,
+       "start": 13.024,
+       "end": 13.644
+      },
+      {
+       "w": "je",
+       "key": true,
+       "start": 13.644,
+       "end": 13.844
+      },
+      {
+       "w": "player",
+       "key": false,
+       "start": 13.844,
+       "end": 14.264
+      },
+      {
+       "w": "ML",
+       "key": false,
+       "start": 14.264,
+       "end": 14.594
+      },
+      {
+       "w": "yang",
+       "key": false,
+       "start": 14.594,
+       "end": 14.924
+      },
+      {
+       "w": "macam",
+       "key": false,
+       "start": 14.924,
+       "end": 15.464
+      },
+      {
+       "w": "ni.",
+       "key": false,
+       "start": 15.464,
+       "end": 15.644
+      }
+     ],
+     "file": "voice/s8_04.wav"
+    }
+   ],
+   "from": 6867
+  }
+ ],
+ "frames": 8081
+}
