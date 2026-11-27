@@ -1,8 +1,8 @@
 import React from 'react';
 import { interpolate } from 'remotion';
-import { clamp, easeInOut, ramp, useSpringAt, useT } from '../anim';
-import { BattleMap } from '../art/Battle';
-import { Bubble, HeroIcon, Label, OtherHero, PhoneFrame, RankBadge, ResultBanner, Tier } from '../art/UI';
+import { clamp, easeInOut, ramp, useT } from '../anim';
+import { InGame } from '../art/Battle';
+import { HeroIcon, Label, OtherHero, PhoneFrame, RankBadge, ResultBanner, Tier } from '../art/UI';
 import { DeskSet } from '../Set';
 import { Camera, SceneShell, Sfx, Svg } from '../Shell';
 import { C, DISPLAY } from '../theme';
@@ -25,7 +25,6 @@ const THEIR_TEAM: Tier[] = ['mythic', 'legend', 'mythic', 'mythic', 'legend'];
 
 export const S2: React.FC = () => {
   const t = useT();
-  const sp = useSpringAt();
   const tSakit = q.word('menyakitkan');
   const tMM = q.word('matchmaking');
   const tYears = q.word('bertahun-tahun');
@@ -65,16 +64,17 @@ export const S2: React.FC = () => {
             <PhoneFrame id="s2" glow={t < tYears && t > tSakit - 0.2 ? C.lose : C.cyan}>
               {/* A: a match falling apart */}
               <g opacity={1 - phaseB}>
-                <BattleMap t={t} id="s2" push={ramp(t, 1, 6)} />
+                <InGame t={t} id="s2" hpMe={interpolate(t, [0.5, tSakit, tMM + 0.2], [0.8, 0.35, 0.05], clamp)} />
+                {/* team chat, scrolling under the minimap */}
                 {CHAT.map((c, i) => {
                   const at = 1.0 + i * 1.25;
-                  const k = sp(at, { damping: 12 });
+                  const k = ramp(t, at, at + 0.2);
+                  const gone = ramp(t, at + 3.4, at + 3.8);
                   return (
-                    <g key={i} opacity={ramp(t, at, at + 0.1) * (1 - ramp(t, at + 3.2, at + 3.6))}>
-                      <Bubble x={430} y={18 + i * 64} w={350} h={52} k={k} tail="left" fill="rgba(12,14,30,0.92)" stroke={C.faint}>
-                        <Label x={18} y={34} size={20} color={C.magenta} weight={800}>{c.who}:</Label>
-                        <Label x={90} y={34} size={22} color={C.text} weight={700}>{c.text}</Label>
-                      </Bubble>
+                    <g key={i} transform={`translate(${10 - (1 - k) * 30} ${126 + i * 30})`} opacity={k * (1 - gone)}>
+                      <rect width={250} height={24} rx={4} fill="rgba(8,10,22,0.78)" />
+                      <Label x={8} y={17} size={14} color={C.magenta} weight={800}>{c.who}:</Label>
+                      <Label x={58} y={17} size={15} color={C.text} weight={700}>{c.text}</Label>
                     </g>
                   );
                 })}
