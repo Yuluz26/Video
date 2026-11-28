@@ -27,3 +27,6 @@ mlbb-pov/public/voice/
 mlbb-pov/public/audio/
 mlbb-pov/output/
 mlbb-pov/.env
+
+# personal clips
+award/
